@@ -1,5 +1,7 @@
 # Shadow Escape
 
+**[Play Shadow Escape in your browser](https://nazneen-1.github.io/Shadow-Escape/)**
+
 Every five seconds, a new shadow starts replaying your moves. Collect crystals, dodge your past selves, and use their pink trails to trap them. A collision with a shadow ends your run.
 
 ## Play locally
